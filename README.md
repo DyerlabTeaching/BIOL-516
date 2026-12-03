@@ -36,20 +36,23 @@ The content of this course is built upon the following general student learning 
 
 ## Schedule of Modules
 
-This course has a total of 10 independent learning modules. Each of these will have content necessary to introduce the concept, some background information on the process/processes, an example manuscript for discussion, a longer narrative document with data and worked examples, an in-class activity for group work, and one or more assessment tools.
+This course has a total of 13 independent learning modules. Each of these will have content necessary to introduce the concept, some background information on the process/processes, an example manuscript for discussion, a longer narrative document with data and worked examples, an in-class activity for group work, and one or more assessment tools.
 
 | Module | Topic |
 |----------------|--------------------------------------------------------|
-| 1 | [Background Data Literacy](https://github.com/DyerlabTeaching/Population-Genetic-Data-Literacy) |
-| 2 | [Genetic Variation](https://github.com/DyerlabTeaching/Genetic-Variation) |
-| 3 | [Inbreeding & Pedigrees](https://github.com/DyerlabTeaching/Inbreeding-and-Pedigrees) |
-| 4 | [Drift & Population Size](https://github.com/DyerlabTeaching/Drift-Population-Size) |
-| 5 | [Mutation](https://github.com/DyerlabTeaching/Mutation) |
-| 6 | [Gene Flow & Structure](https://github.com/DyerlabTeaching/Gene-Flow-and-Structure) |
-| 7 | [Parentage Analysis & Forensic Genetics](https://github.com/DyerlabTeaching/Parentage-Forensic-Genetics) |
-| 8 | [Selection](https://github.com/DyerlabTeaching/Selection) |
-| 9 | [Linkage & Recombination](https://github.com/DyerlabTeaching/Linkage-and-Recombination) |
-| 10 | [The Coalescent Process](https://github.com/DyerlabTeaching/Coalescent) |
+| 1 | [Data Visualization](https://dyerlabteaching.github.io/Data_Visualization/narrative.html) |
+| 2 | [Hardy-Weinberg Equilibrium](https://dyerlabteaching.github.io/Hardy-Weinberg-Equilibrium/narrative.html) |
+| 3 | [Nonrandom Mating](https://dyerlabteaching.github.io/Inbreeding/narrative.html) |
+| 4 | [Pedigree Analysis](https://dyerlabteaching.github.io/Pedigree-Analysis/narrative.html) |
+| 5 | [Parentage Analysis](https://dyerlabteaching.github.io/Parentage-Forensic-Genetics/narrative.html) |
+| 6 | [Genetic Drift & Mutation](https://dyerlabteaching.github.io/Drift-and-Mutation/narrative.html) |
+| 7 | [Population Subdivision](https://dyerlabteaching.github.io/Population-Subdivision/narrative.html) |
+| 8 | [Genetic Structure](https://dyerlabteaching.github.io/Genetic-Structure/narrative.html) |
+| 9 | [Genetic Diversity](https://dyerlabteaching.github.io/Genetic-Diversity/narrative.html) |
+| 10 | [Individual & Population Assignment](https://dyerlabteaching.github.io/Assignment/narrative.html) |
+| 11 | Selection *(coming soon)* |
+| 12 | Linkage & Recombination *(coming soon)* |
+| 13 | The Coalescent Process *(coming soon)* |
 
 ## Deliverables
 
